@@ -1,0 +1,23 @@
+{
+  "name": "rfp-agent",
+  "version": "1.0.0",
+  "description": "AI-assisted RFP response app for custom air freight: requirements, routing, pricing loop, proposal and acceptance, with human checkpoints and a live agent orchestration panel",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --disable-warning=ExperimentalWarning --test",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0"
+  }
+}
