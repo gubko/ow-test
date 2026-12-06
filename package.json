@@ -10,7 +10,8 @@
   },
   "scripts": {
     "test": "node --disable-warning=ExperimentalWarning --test",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "step1": "node scripts/step1.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.17.0",
