@@ -14,11 +14,13 @@
     "check-ai": "node scripts/checkAi.js",
     "check-email": "node scripts/checkEmail.js",
     "gmail-auth": "node scripts/gmailAuth.js",
+    "inbox-check": "node scripts/inboxCheck.js",
     "db": "node --disable-warning=ExperimentalWarning scripts/db.js",
     "step1": "node scripts/step1.js",
     "step2": "node scripts/step2.js",
     "step3": "node scripts/step3.js",
-    "step4": "node scripts/step4.js"
+    "step4": "node scripts/step4.js",
+    "step5": "node --disable-warning=ExperimentalWarning scripts/step5.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.17.0",
@@ -27,6 +29,8 @@
     "fast-xml-parser": "^5.12.1",
     "fflate": "^0.8.3",
     "google-auth-library": "^11.3.4",
+    "imapflow": "^2.12.2",
+    "mailparser": "^3.15.2",
     "nodemailer": "^10.6.4"
   },
   "devDependencies": {
