@@ -14,6 +14,7 @@
     "check-ai": "node scripts/checkAi.js",
     "check-email": "node scripts/checkEmail.js",
     "gmail-auth": "node scripts/gmailAuth.js",
+    "db": "node --disable-warning=ExperimentalWarning scripts/db.js",
     "step1": "node scripts/step1.js",
     "step2": "node scripts/step2.js",
     "step3": "node scripts/step3.js",
