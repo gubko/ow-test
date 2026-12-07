@@ -13,7 +13,8 @@
     "lint": "eslint .",
     "check-ai": "node scripts/checkAi.js",
     "step1": "node scripts/step1.js",
-    "step2": "node scripts/step2.js"
+    "step2": "node scripts/step2.js",
+    "step3": "node scripts/step3.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.17.0",
