@@ -12,7 +12,8 @@
     "test": "node --disable-warning=ExperimentalWarning --test",
     "lint": "eslint .",
     "check-ai": "node scripts/checkAi.js",
-    "step1": "node scripts/step1.js"
+    "step1": "node scripts/step1.js",
+    "step2": "node scripts/step2.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.17.0",
