@@ -11,6 +11,7 @@
   "scripts": {
     "test": "node --disable-warning=ExperimentalWarning --test",
     "lint": "eslint .",
+    "check-ai": "node scripts/checkAi.js",
     "step1": "node scripts/step1.js"
   },
   "dependencies": {
