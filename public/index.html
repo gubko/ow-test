@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RFP Agent: Air Freight Proposals</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✈</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="logo">✈</span>
+      <div>
+        <div class="title">RFP Agent</div>
+        <div class="subtitle">Custom air freight proposals</div>
+      </div>
+    </div>
+    <div id="rfp-meta" class="rfp-meta"></div>
+    <div id="status" class="status"></div>
+  </header>
+
+  <div class="layout">
+    <main>
+      <nav id="stepper" class="stepper"></nav>
+      <div id="busy" class="busy hidden"></div>
+      <div id="error" class="error-banner hidden"></div>
+      <section id="panel"></section>
+    </main>
+
+    <aside class="orch">
+      <div class="orch-head">
+        <div>
+          <div class="orch-title"><span class="live-dot"></span>Agent orchestration</div>
+          <div class="orch-sub">What the AI agents are doing behind the scenes</div>
+        </div>
+      </div>
+      <div id="agents" class="agents"></div>
+      <div class="feed-filters" id="feed-filters">
+        <button data-filter="all" class="on">All</button>
+        <button data-filter="human">👤 Needs a person</button>
+        <button data-filter="issues">⚠ Retries &amp; fallbacks</button>
+      </div>
+      <ol id="feed" class="feed"></ol>
+    </aside>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="app.js" type="module"></script>
+</body>
+</html>
